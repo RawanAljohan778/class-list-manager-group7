@@ -3,7 +3,7 @@
 names = ["Rawan", "Ghaidafares", "Norah", "Reema", "Mashael"]
 
 # ===== Each student adds her function BELOW this line =====
-
+#Written by: Rawan (Task 1)
 def count_names(names_list):
     return len(names_list)
 #Written by: Ghaida 
