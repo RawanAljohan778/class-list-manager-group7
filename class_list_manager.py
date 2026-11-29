@@ -1,11 +1,11 @@
-# # Class List Manager - Group 7
+ # Class List Manager - Group 7
 # MIS 211 Bonus Assignment (GitHub Teamwork)
 names = ["Rawan", "Ghaidafares", "Norah", "Reema", "Mashael"]
 
 # ===== Each student adds her function BELOW this line =====
 #Written by: Rawan (Task 1)
-def count_names(names_list):
-    return len(names_list)
+def count_names(names):
+    return len(names)
 #Written by: Ghaida 
 def search_name(names, name):
     for n in names:
