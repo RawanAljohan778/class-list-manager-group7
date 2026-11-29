@@ -19,8 +19,12 @@ def names_starting_with(names, letter):
         if name.startswith(letter):
             result.append(name)
     return result
-
-
+# Written by: Norah (Task 3)
+def to_upper(names):
+    result = []
+    for name in names:
+        result.append(name.upper())
+    return result
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
@@ -29,4 +33,7 @@ def main():
     print("Search Reema:", search_name(names, "Reema"))
     print("Search Sara:", search_name(names, "Sara"))
     print("Names starting with R:", names_starting_with(names, "R"))
+    print("Uppercase names:", to_upper(names))
 main()
+
+
